@@ -1,4 +1,4 @@
-####Installing phpMyAdmin via Caddyfile
+###Installing phpMyAdmin via Caddyfile
 Requires `git` caddy extension
 
 > Please note that initial cloning will take a long time.
@@ -15,5 +15,3 @@ phpmyadmin.example.com {
   }
 }
 ```
-
----
